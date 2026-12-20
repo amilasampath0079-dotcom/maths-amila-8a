@@ -1,0 +1,57 @@
+<!doctype html><html lang="si"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>අමිල සම්පත් | ගණිතය 8</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at top,#1d3d62,#071326 65%);color:#fff;font-family:"Noto Sans Sinhala","Iskoola Pota",sans-serif}header{text-align:center;padding:25px 10px;background:#06101e;border-bottom:2px solid #d9ad48}.brand{font-size:clamp(30px,6vw,48px);font-weight:900;color:#f5c451}.subject{font-size:30px;font-weight:900}.lesson{color:#ffbd69}.wrap{max-width:850px;margin:20px auto;padding:0 12px}.panel{background:linear-gradient(145deg,#193453,#0c1c31);border:1px solid #d9ad4866;border-radius:20px;padding:20px;margin:16px 0;box-shadow:0 12px 32px #0005}.teacher{display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap}.photo{width:110px;height:110px;border-radius:50%;border:4px solid #f5c451;object-fit:cover;background:#263d59}.pill{display:inline-block;padding:9px 14px;margin:5px;border-radius:24px;background:#ffffff14;color:#ffe2a0}.notice{line-height:1.8;color:#ffdf9b}button{border:0;border-radius:12px;padding:12px 17px;margin:5px;background:linear-gradient(90deg,#f5c451,#ff8a28);font-size:16px;font-weight:bold;cursor:pointer;color:#172033}.secondary{background:#284361;color:white}.qtop,.actions{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;color:#ffdc91}.barbg{height:9px;background:#ffffff22;border-radius:20px;margin:12px 0}.bar{height:9px;width:0;background:#35d39a;border-radius:20px}.qtext{font-size:21px;line-height:1.8;margin:18px 0}.options{display:grid;grid-template-columns:1fr 1fr;gap:10px}.opt{background:#203958;color:white;border:1px solid #ffffff35;text-align:left}.opt.correct{background:#14543f;color:white}.opt.wrong{background:#662b37;color:white}.feedback{display:none;background:#07182a;padding:15px;border-radius:14px;line-height:1.8;margin-top:15px}.hidden{display:none!important}.royal{background:linear-gradient(135deg,#fff8df,#eed18b);color:#3c2a08;text-align:center;padding:28px;border:6px double #a77b27;border-radius:14px}.royal h2{color:#805515}.grade{font-size:42px;color:#8c5d13;font-weight:900}.teacher-seal{display:inline-grid;place-items:center;width:88px;height:88px;margin-top:12px;border:3px double #f5c451;border-radius:50%;color:#ffe2a0;font-weight:900;line-height:1.35;box-shadow:0 0 0 4px #f5c45122, inset 0 0 14px #f5c45133;text-align:center}.teacher-seal small{font-size:10px;color:#f5c451}.seal{display:inline-grid;place-items:center;width:100px;height:100px;border:3px solid #9b7025;border-radius:50%;font-weight:900;margin:15px;color:#805515}input{padding:12px;border-radius:8px;max-width:100%}@media(max-width:600px){.options{grid-template-columns:1fr}.qtext{font-size:18px}}@media print{body{background:white}.no-print,header,.hero,#quiz,#result{display:none!important}.royal{min-height:90vh;display:flex;flex-direction:column;justify-content:center}}
+</style></head><body>
+<header><div class="brand">අමිල සම්පත්</div><div class="subject">ගණිතය 8</div><div class="lesson">දෙවන පාඩම • සංඛ්‍යා රටා</div><div>ඔත්තේ සංඛ්‍යා රටාව | සාධාරණ පදය 2n − 1</div></header>
+<main class="wrap">
+<section class="panel hero"><div class="teacher"><img id="teacherPhoto" class="photo" alt="අමිල සම්පත්" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Crect width='100%25' height='100%25' fill='%23263d59'/%3E%3Ctext x='50%25' y='58%25' font-size='42' text-anchor='middle' fill='%23f5c451'%3EAS%3C/text%3E%3C/svg%3E"><div><div class="brand" style="font-size:27px">අමිල සම්පත්</div><b>ගණිතය 8</b><div>ගණිත දක්ෂතා අභියෝගය</div><div class="teacher-seal">අමිල<br>සම්පත්<br><small>ගුරු මුද්‍රාව</small></div></div></div>
+<div style="text-align:center"><span class="pill">ප්‍රශ්න 25</span><span class="pill">එකකට ලකුණු 4</span><span class="pill">මුළු ලකුණු 100</span></div>
+<p class="notice">වැරදි පිළිතුරක් තෝරාගත් විට කාටූන් චරිතයක් සමඟ නිවැරදි පිළිතුර පැහැදිලි කරයි. අවසානයේ A, B, C, D ශ්‍රේණි සහිත සහතිකයක් ලබාගන්න.</p>
+<div class="no-print"><label>ගුරු ඡායාරූපය එක් කරන්න (මෙම උපකරණයේ පෙන්වීමට):</label><br><input type="file" id="photoUpload" accept="image/*"><p class="notice">සියලුම දරුවන්ට ඔබේ ඡායාරූපය පෙනීමට නම් එය HTML ගොනුව තුළම ඇතුළත් කර වෙබ් අඩවියට යැවිය යුතුය.</p></div>
+<div style="text-align:center"><button id="start">ප්‍රශ්න පත්‍රය ආරම්භ කරන්න</button><button class="secondary" id="sound">🔊 ශබ්දය සක්‍රිය කරන්න</button></div></section>
+<section id="quiz" class="panel hidden"><div class="qtop"><span id="qnum"></span><span id="score"></span></div><div class="barbg"><div class="bar" id="bar"></div></div><div class="qtext" id="question"></div><div class="options" id="options"></div><div class="feedback" id="feedback"><span id="cartoon" style="font-size:35px">🦉</span> <b id="fbtitle"></b><div id="fbtext"></div></div><div class="actions"><button id="next" disabled>ඊළඟ ප්‍රශ්නය</button></div></section>
+<section id="result" class="panel hidden"><h2 style="color:#f5c451">ඔබගේ ප්‍රතිඵලය</h2><div class="brand" id="final"></div><div id="grade"></div><p class="notice">සහතිකයට නම ඇතුළත් කරන්න.</p><input id="student" placeholder="දරුවාගේ නම"><div><button id="makeCert">සහතිකය සකස් කරන්න</button><button class="secondary" id="whatsapp">WhatsApp ප්‍රතිඵලය</button></div></section>
+<section id="certificate" class="panel hidden"><div class="royal"><div>✦ ගෞරවනීය සහතික පත්‍රය ✦</div><h2>ගණිත දක්ෂතා සහතිකය</h2><div>මෙම සහතිකය පිරිනමනු ලබන්නේ</div><h2 id="certName"></h2><div>8 ශ්‍රේණිය • සංඛ්‍යා රටා • ඔත්තේ සංඛ්‍යා රටාව</div><div class="grade" id="certGrade"></div><div id="certMarks"></div><div class="seal">අමිල<br>සම්පත්<br>මුද්‍රාව</div><h2>අමිල සම්පත්</h2><div>ගණිතය 8 | 071-8381690</div></div><div class="no-print" style="text-align:center"><button onclick="window.print()">සහතිකය මුද්‍රණය / PDF</button></div></section>
+</main>
+<script>
+const Q=[
+["1, 3, 5, 7, ... රටාවේ සාධාරණ පදය කුමක්ද?",["2n","2n − 1","n + 2","n²"],1,"ඔත්තේ සංඛ්‍යා රටාවේ සාධාරණ පදය 2n − 1 වේ."],
+["2n − 1 හි n = 1 නම් පදය කීයද?",["0","1","2","3"],1,"2 × 1 − 1 = 1."],
+["n = 4 නම් 2n − 1 හි අගය කීයද?",["5","6","7","8"],2,"2 × 4 − 1 = 7."],
+["n = 6 නම් පදයේ අගය කීයද?",["10","11","12","13"],1,"2 × 6 − 1 = 11."],
+["ඔත්තේ සංඛ්‍යා රටාවේ 10වන පදය කීයද?",["18","19","20","21"],1,"2 × 10 − 1 = 19."],
+["15වන පදය සොයන්න.",["27","28","29","30"],2,"2 × 15 − 1 = 29."],
+["n = 20 විට 2n − 1 හි අගය කීයද?",["38","39","40","41"],1,"2 × 20 − 1 = 39."],
+["25වන පදය කීයද?",["47","48","49","50"],2,"2 × 25 − 1 = 49."],
+["n = 12 විට පදයේ අගය කීයද?",["21","22","23","24"],2,"2 × 12 − 1 = 23."],
+["30වන පදය කීයද?",["57","58","59","60"],2,"2 × 30 − 1 = 59."],
+["8වන පදය සොයන්න.",["13","14","15","16"],2,"2 × 8 − 1 = 15."],
+["2n − 1 = 17 නම් n කීයද?",["8","9","10","11"],1,"2n − 1 = 17 ⇒ 2n = 18 ⇒ n = 9."],
+["19 යනු කීවන පදයද?",["8වන","9වන","10වන","11වන"],2,"2n − 1 = 19 ⇒ 2n = 20 ⇒ n = 10."],
+["31 යනු කීවන පදයද?",["14වන","15වන","16වන","17වන"],2,"2n − 1 = 31 ⇒ 2n = 32 ⇒ n = 16."],
+["49 යනු කීවන පදයද?",["23වන","24වන","25වන","26වන"],2,"2n − 1 = 49 ⇒ n = 25."],
+["63 යනු කීවන පදයද?",["30වන","31වන","32වන","33වන"],2,"2n − 1 = 63 ⇒ n = 32."],
+["79 යනු කීවන පදයද?",["38වන","39වන","40වන","41වන"],2,"2n − 1 = 79 ⇒ n = 40."],
+["101 යනු කීවන පදයද?",["49වන","50වන","51වන","52වන"],2,"2n − 1 = 101 ⇒ n = 51."],
+["40වන පදය කීයද?",["77","78","79","80"],2,"2 × 40 − 1 = 79."],
+["50වන පදය කීයද?",["97","98","99","100"],2,"2 × 50 − 1 = 99."],
+["2n − 1 = 35 නම් n කීයද?",["16","17","18","19"],2,"2n − 1 = 35 ⇒ 2n = 36 ⇒ n = 18."],
+["41 යනු කීවන පදයද?",["19වන","20වන","21වන","22වන"],2,"2n − 1 = 41 ⇒ n = 21."],
+["2n − 1 = 55 නම් n කීයද?",["26","27","28","29"],2,"2n − 1 = 55 ⇒ n = 28."],
+["75වන පදය කීයද?",["147","148","149","150"],2,"2 × 75 − 1 = 149."],
+["121 යනු කීවන පදයද?",["59වන","60වන","61වන","62වන"],2,"2n − 1 = 121 ⇒ n = 61."]
+];
+let i=0,marks=0,done=false,sound=false,ctx=null;
+const el=id=>document.getElementById(id);
+el("photoUpload").onchange=e=>{let f=e.target.files[0];if(f){let r=new FileReader();r.onload=()=>{el("teacherPhoto").src=r.result;localStorage.setItem("amilaG8Photo",r.result)};r.readAsDataURL(f)}};
+if(localStorage.getItem("amilaG8Photo"))el("teacherPhoto").src=localStorage.getItem("amilaG8Photo");
+function tone(f){if(!sound)return;try{ctx=ctx||new(window.AudioContext||window.webkitAudioContext)();let o=ctx.createOscillator(),g=ctx.createGain();o.frequency.value=f;o.connect(g);g.connect(ctx.destination);g.gain.value=.05;o.start();o.stop(ctx.currentTime+.15)}catch(e){}}
+el("sound").onclick=()=>{sound=!sound;el("sound").textContent=sound?"🔊 ශබ්දය සක්‍රියයි":"🔇 ශබ්දය අක්‍රියයි";tone(700)};
+el("start").onclick=()=>{el("quiz").classList.remove("hidden");el("start").disabled=true;show();};
+function show(){done=false;el("qnum").textContent=`ප්‍රශ්නය ${i+1} / 25`;el("score").textContent=`ලකුණු ${marks}`;el("bar").style.width=(i/25*100)+"%";el("question").textContent=Q[i][0];el("feedback").style.display="none";el("next").disabled=true;el("options").innerHTML="";Q[i][1].forEach((v,j)=>{let b=document.createElement("button");b.className="opt";b.textContent=""+String.fromCharCode(65+j)+". "+v;b.onclick=()=>answer(j,b);el("options").appendChild(b)})}
+function answer(a,b){if(done)return;done=true;let right=Q[i][2];[...el("options").children].forEach((x,j)=>{x.disabled=true;if(j===right)x.classList.add("correct")});if(a===right){marks+=4;el("fbtitle").textContent="නිවැරදියි! ලකුණු 4ක්.";el("cartoon").textContent="🦉";tone(820)}else{b.classList.add("wrong");el("fbtitle").textContent="අපි නිවැරදි පිළිතුර ඉගෙන ගනිමු.";el("cartoon").textContent="🦊";tone(220)}el("fbtext").textContent=Q[i][3];el("feedback").style.display="block";el("score").textContent=`ලකුණු ${marks}`;el("next").disabled=false}
+el("next").onclick=()=>{if(i<24){i++;show()}else finish()};
+function finish(){el("quiz").classList.add("hidden");el("result").classList.remove("hidden");let g=marks>=75?"A":marks>=65?"B":marks>=50?"C":"D";el("final").textContent=marks+" / 100";el("grade").textContent="ඔබගේ ශ්‍රේණිය: "+g;el("grade").dataset.g=g}
+el("makeCert").onclick=()=>{let n=el("student").value.trim();if(!n){alert("නම ඇතුළත් කරන්න.");return}el("certName").textContent=n;el("certGrade").textContent="ශ්‍රේණිය "+el("grade").dataset.g;el("certMarks").textContent="ලකුණු: "+marks+" / 100";el("certificate").classList.remove("hidden")};
+el("whatsapp").onclick=()=>{let m=`අමිල සම්පත් - ගණිතය 8\\nසංඛ්‍යා රටා\\nනම: ${el("student").value||"සඳහන් නැත"}\\nලකුණු: ${marks}/100\\nශ්‍රේණිය: ${el("grade").dataset.g}`;window.open("https://wa.me/94718381690?text="+encodeURIComponent(m),"_blank")};
+</script></body></html>
